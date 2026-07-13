@@ -8,7 +8,7 @@ Usage of aisimov-bench -format text or string
 
 example 1 with text output:
 
-	'$ aisimov-bench -format text
+	$ aisimov-bench -format text
 
 	Detected 8 CPU cores. Starting integer benchmark for 10 seconds...
 
@@ -18,11 +18,11 @@ example 1 with text output:
 	Cores used:         8
 	Total operations:   4349756250000
 	Ops/second:         434313901950.26
-	Ops/core/second:    54289237743.78'
+	Ops/core/second:    54289237743.78
 
 example 3 with json output:
 
-	'$ aisimov-bench -format json
+	$ aisimov-bench -format json
 	
 	Detected 8 CPU cores. Starting integer benchmark for 10 seconds...
 	{
@@ -32,5 +32,5 @@ example 3 with json output:
 	  "ops_per_second": 430890199898.94464,
 	  "ops_per_core": 53861274987.36808,
 	  "cores_used": 8
-	}'
+	}
 
